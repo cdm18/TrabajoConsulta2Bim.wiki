@@ -2,9 +2,9 @@ El Manifiesto Reactivo (Reactive Manifesto) es un documento creado en 2014 que e
 
 Los principios clave del Manifiesto Reactivo son (Bonér et al., 2014):
 
-* **Reactivo:** Los sistemas responden de manera oportuna si hay fallos, cargas, o entradas de usuarios.
+* **Responsivo:** Los sistemas reactivos deben cunmplir de manera oportuna si hay fallos, cargas, o entradas de usuario con una respuesta bajo un tiempo establecido. 
 
-* **Resiliente:** Los sistemas permanecen responsivos frente a fallos.
+* **Resiliente:** Los sistemas permanecen reactivos y enviando respuestas con normalidad frente a fallos, es decir se sigue trabajando con las respuestas.
 
 * **Elástico:** Los sistemas permanecen receptivos bajo variaciones de carga.
 
