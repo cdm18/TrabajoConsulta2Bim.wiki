@@ -14,3 +14,11 @@ Las principales características de la programación reactiva son:
 
 * **Orientada a mensajes:** La comunicación entre componentes se realiza mediante mensajes asíncronos.
 
+Los principios clave de la programación reactiva son (RxJS, 2023):
+
+* **Ejecución asíncrona:** Los flujos de datos se procesan de forma asíncrona sin bloquear el subproceso principal. Esto mejora la escalabilidad y eficiencia.
+
+* **Emisión de datos:** Los datos se emiten secuencialmente a los flujos. Esto permite a los suscriptores recibir los datos en orden.
+
+* **Reacción a cambios:** Los suscriptores pueden reaccionar a cambios en los flujos de datos y propagar esos cambios.
+
