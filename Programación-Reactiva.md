@@ -22,3 +22,5 @@ Los principios clave de la programación reactiva son (RxJS, 2023):
 
 * **Reacción a cambios:** Los suscriptores pueden reaccionar a cambios en los flujos de datos y propagar esos cambios.
 
+En conclusion, la programación reactiva es un paradigma de programación orientado en torno a los flujos de datos y la propagación del cambio. Esto significa que debería ser posible expresar flujos de datos estáticos o dinámicos con facilidad en los lenguajes de programación utilizados y que el modelo de ejecución propague los cambios a través del flujo de datos.
+
