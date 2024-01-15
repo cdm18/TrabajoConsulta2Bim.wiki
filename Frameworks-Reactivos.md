@@ -12,10 +12,6 @@ Algunos de los frameworks reactivos más populares son:
 
 ****Spring WebFlux**:** Módulo de Spring Framework que implementa el patrón Reactive Streams para construir aplicaciones web reactivas y no bloqueantes en Java. Alternativa funcional a Spring MVC.
 
-Sin embargo se existe la posibilidad de que uno sea mucho más versátil que otro, es asi como se puede ejemplificar a el framework denominado _Angular_, el cual utiliza el concepto de Observables para implementar el paradigma de programación reactiva. Los Observables son objetos que representan una secuencia de valores que se pueden suscribir para recibir notificaciones de cambios.
-
-Angular utiliza los Observables para conectar los datos con la interfaz de usuario. Cuando los datos cambian, Angular notifica a la interfaz de usuario de los cambios, lo que hace que se actualice automáticamente.
-
 Algunos de los beneficios de utilizar este Framework Reactivo incluyen:
 
 **Mejor rendimiento:** los Frameworks Reactivos pueden mejorar el rendimiento de las aplicaciones web al evitar la necesidad de recargar la página completa cuando se producen cambios en los datos.
