@@ -1,5 +1,4 @@
-
-  import rx.lang.scala._
+import rx.lang.scala._
 
 object ConsultaEjemplo extends App {
 
@@ -23,3 +22,16 @@ object ConsultaEjemplo extends App {
   spacesObs.subscribe(spaces =>
     println(s"The number of spaces is: $spaces")
   )
+
+  val wordsObs = Observable.just(" ab1 cx2d 3b ")
+    .map(text =>
+      text.split(" ")
+        .filter(_.nonEmpty)
+        .length
+    )
+
+  wordsObs.subscribe(words =>
+    println(s"The number of words is: $words")
+  )
+
+}
