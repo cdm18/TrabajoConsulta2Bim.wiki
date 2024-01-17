@@ -1,37 +1,37 @@
-import rx.lang.scala._
+  import rx.lang.scala._
 
-object ConsultaEjemplo extends App {
+  object ConsultaEjemplo extends App {
 
-  val textObs = Observable.just("ab1cx2d3b")
+    val textObs = Observable.just("ab1cx2d3b")
 
-  textObs.map(text =>
-    text.toCharArray.toStream
-      .filter(_.isDigit)
-      .toList
-  ).subscribe(numbers =>
-    println(s"The numbers are: $numbers")
-  )
-
-  val spacesObs = Observable.just(" ab1 cx2d 3b ")
-    .map(text =>
+    textObs.map(text =>
       text.toCharArray.toStream
-        .filter(_.isSpaceChar)
-        .length
+        .filter(_.isDigit)
+        .toList
+    ).subscribe(numbers =>
+      println(s"The numbers are: $numbers")
     )
 
-  spacesObs.subscribe(spaces =>
-    println(s"The number of spaces is: $spaces")
-  )
+    val spacesObs = Observable.just(" ab1 cx2d 3b ")
+      .map(text =>
+        text.toCharArray.toStream
+          .filter(_.isSpaceChar)
+          .length
+      )
 
-  val wordsObs = Observable.just(" ab1 cx2d 3b ")
-    .map(text =>
-      text.split(" ")
-        .filter(_.nonEmpty)
-        .length
+    spacesObs.subscribe(spaces =>
+      println(s"The number of spaces is: $spaces")
     )
 
-  wordsObs.subscribe(words =>
-    println(s"The number of words is: $words")
-  )
+    val wordsObs = Observable.just(" ab1 cx2d 3b ")
+      .map(text =>
+        text.split(" ")
+          .filter(_.nonEmpty)
+          .length
+      )
 
-}
+    wordsObs.subscribe(words =>
+      println(s"The number of words is: $words")
+    )
+
+  }
